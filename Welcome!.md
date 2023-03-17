@@ -1,5 +1,5 @@
 # Euan's Student Calculator
-## Description
+## My Calculator
 This entry-level application will allow an administrator to successfully upload, edit and view students' marks on a single system. This terminal application has been based on being able to complete functions and utilise commands, including inputs of students, inputting marks, updating marks and viewing group statistics including percentages and student ranking... 
 
 
@@ -20,23 +20,24 @@ The application has been made using the following grading and marking criteria. 
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
 ## Design
-### UML: Use Case Diagram
-*to be inserted by the student*
-### UML: Class Diagram 
-*to be inserted by the student*
+### UML:
+<img width="1155" alt="image" src="https://user-images.githubusercontent.com/114670402/225937616-ab1ae841-1b55-4536-8941-1d97c71f9c89.png">
+
+
+
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+<img width="391" alt="image" src="https://user-images.githubusercontent.com/114670402/225937905-ac5e4319-c92a-4055-ad7d-1204e88a709a.png">
+<img width="349" alt="image" src="https://user-images.githubusercontent.com/114670402/225938305-a43c9f19-d760-4e06-af5e-f59b312fd1ec.png">
+<img width="327" alt="image" src="https://user-images.githubusercontent.com/114670402/225938582-f1ee1bd8-bacd-4dbe-bb53-7045ffe43ccf.png">
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/114670402/225938766-70de91e6-7b26-4e9e-bc2c-59e99594c463.png">
 
-### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *Here's how I would like to improve my application for the future and *
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. In the future, I would like the application to be able to email students with the marks that have been recorded.
+2. A limitation is being able to add additional students, I look to change this in the future.
+3. I look to extend the future capability of the ability of the application to display a pie chart of marks received in an user friendly AI.
+4. I want to connect a database that will allow me to store the students details, so that it will allow me to close the app and open where I left off.
+5. A limitation is the application not being able to display in depth results and feedback. I look to add more statistics to this in the future.
